@@ -1,0 +1,6 @@
+##### Ignore jupyter notebook language for GitHub repository #####
+*.json linguist-detectable=false
+*.ipynb linguist-detectable=false
+
+notebooks/** linguist-vendored
+data/** linguist-vendored
